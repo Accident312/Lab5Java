@@ -1555,3 +1555,202 @@
 [INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
 [INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
 [INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T22:49:19.776660800] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.Main.info: Запуск приложения HabrSync
+[INFO] org.hibernate.orm.core: HHH000001: Hibernate ORM core version 7.4.15.Final
+[INFO] org.hibernate.orm.connections.pooling: HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:habrdb;DB_CLOSE_DELAY=-1]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: HABRDB/PUBLIC
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 100
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: H2 Console доступна: http://26.245.78.182:8082
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Планировщик запущен. Используется: RealHabrParser
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:10.418334200] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Приложение успешно запущено
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:16.138123100] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:17.138954700] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:17.475336] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:18.476228] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:23.598403600] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:24.599828] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:29.729319800] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:30.730628400] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:35.884709700] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:36.887045500] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:42.015146900] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:38:43.016470600] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Получен сигнал остановки...
+[INFO] ru.habr.hibernate.example.Main.info: Запуск приложения HabrSync
+[INFO] org.hibernate.orm.core: HHH000001: Hibernate ORM core version 7.4.15.Final
+[INFO] org.hibernate.orm.connections.pooling: HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:habrdb;DB_CLOSE_DELAY=-1]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: HABRDB/PUBLIC
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 100
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: H2 Console доступна: http://26.245.78.182:8082
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Планировщик запущен. Используется: RealHabrParser
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Приложение успешно запущено
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:43:54.257665900] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:43:59.760896100] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:00.762901700] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:05.889622600] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:06.890990600] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:12.025575800] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:13.026445] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:18.147689300] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:19.148694500] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:24.274264500] Новых данных не получено.
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:25.275799800] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/all/
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Получен сигнал остановки...
+[INFO] ru.habr.hibernate.example.Main.info: Запуск приложения HabrSync
+[INFO] org.hibernate.orm.core: HHH000001: Hibernate ORM core version 7.4.15.Final
+[INFO] org.hibernate.orm.connections.pooling: HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:habrdb;DB_CLOSE_DELAY=-1]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: HABRDB/PUBLIC
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 100
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: H2 Console доступна: http://26.245.78.182:8082
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Планировщик запущен. Используется: RealHabrParser
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:44:44.398344400] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Приложение успешно запущено
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Получен сигнал остановки...
+[INFO] ru.habr.hibernate.example.Main.info: Запуск приложения HabrSync
+[INFO] org.hibernate.orm.core: HHH000001: Hibernate ORM core version 7.4.15.Final
+[INFO] org.hibernate.orm.connections.pooling: HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:habrdb;DB_CLOSE_DELAY=-1]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: HABRDB/PUBLIC
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 100
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: H2 Console доступна: http://26.245.78.182:8082
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Планировщик запущен. Используется: RealHabrParser
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:46:47.375384200] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Приложение успешно запущено
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.Main.info: Запуск приложения HabrSync
+[INFO] org.hibernate.orm.core: HHH000001: Hibernate ORM core version 7.4.15.Final
+[INFO] org.hibernate.orm.connections.pooling: HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:habrdb;DB_CLOSE_DELAY=-1]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: HABRDB/PUBLIC
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 100
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: H2 Console доступна: http://26.245.78.182:8082
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Планировщик запущен. Используется: RealHabrParser
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:40.782024400] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: Приложение успешно запущено
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:47.810494900] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:48.812300400] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:51.051575300] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:52.052584100] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:54.250632900] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:55.251553200] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:57.572814500] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:54:58.574920200] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:01.173163300] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:02.173434500] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:04.434724] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:05.436140500] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:07.710026] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:08.711221700] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:10.977905900] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:11.980072200] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Парсинг завершен. Успешно обработано: 20
+[INFO] ru.habr.hibernate.example.service.HabrSyncService.info: Итог синхронизации: Успешно=20, Ошибок=0
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:14.410419800] Синхронизировано статей: 20
+[INFO] ru.habr.hibernate.example.ApplicationRunner.info: [2026-12-28T23:55:15.411964200] Начало цикла синхронизации...
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Начало парсинга страницы: https://habr.com/ru/feed/
+[INFO] ru.habr.hibernate.example.parser.RealHabrParser.info: Найдено статей на странице: 20

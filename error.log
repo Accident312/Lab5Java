@@ -7,3 +7,31 @@
 [WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 
 [WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 
 [WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 
+[WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: HTTP error fetching URL. Status=500, URL=[https://habr.com/ru/all/] - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка подключения к Habr: Read timed out - 
+[WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Cannot invoke "org.jsoup.nodes.Element.text()" because "ratingEl" is null - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Cannot invoke "org.jsoup.nodes.Element.text()" because "ratingEl" is null - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Cannot invoke "org.jsoup.nodes.Element.text()" because "ratingEl" is null - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Cannot invoke "org.jsoup.nodes.Element.text()" because "ratingEl" is null - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Read timed out - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Cannot invoke "org.jsoup.nodes.Element.text()" because "ratingEl" is null - 
+[WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 
+[SEVERE] ru.habr.hibernate.example.parser.RealHabrParser.error: Ошибка при обработке карточки: Cannot invoke "org.jsoup.nodes.Element.text()" because "followersEl" is null - 
+[WARN] org.hibernate.orm.connections.pooling: HHH10001002: Using built-in connection pool (not intended for production use) - 

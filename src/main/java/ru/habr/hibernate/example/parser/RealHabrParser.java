@@ -20,7 +20,7 @@ public class RealHabrParser implements HabrParser {
     private static final Logger infoLogger = LoggerConfig.getInfoLogger(RealHabrParser.class);
     private static final Logger errorLogger = LoggerConfig.getErrorLogger(RealHabrParser.class);
 
-    private static final String HABR_URL = "https://habr.com/ru/all/";
+    private static final String HABR_URL = "https://habr.com/ru/feed/";
 
     @Override
     public List<ParsedPublicationDto> parseArticles() {
@@ -51,13 +51,47 @@ public class RealHabrParser implements HabrParser {
                     String fullTextUrl = linkEl != null ? linkEl.attr("abs:href") : "";
 
                     Element authorEl = card.selectFirst("a.tm-user-info__username");
+                    Document authorDoc = Jsoup.connect(authorEl.attr("abs:href"))
+                            .userAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+                            .timeout(10000)
+                            .get();
+
+                    BigDecimal rating = BigDecimal.ZERO;
+                    int followers = 0;
+                    Elements stats = authorDoc.select("div.stats-container.horizontal.stats div.stat");
+                    for (Element stat : stats) {
+                        Element label = stat.selectFirst("div.label");
+                        Element counter = stat.selectFirst("div.counter");
+
+                        if (label != null && counter != null) {
+                            String labelText = label.text().trim();
+                            String valueText = counter.text().trim();
+
+                            if ("Рейтинг".equals(labelText)) {
+                                // Заменяем запятую на точку для BigDecimal и убираем лишние символы
+                                String cleanRating = valueText.replaceAll("[^0-9.,]", "").replace(",", ".");
+                                try {
+                                    rating = new BigDecimal(cleanRating);
+                                } catch (NumberFormatException e) {
+                                    errorLogger.warning("Не удалось распарсить рейтинг: " + valueText);
+                                }
+                            } else if ("Подписчики".equals(labelText)) {
+                                String cleanFollowers = valueText.replaceAll("[^0-9]", "");
+                                try {
+                                    followers = Integer.parseInt(cleanFollowers);
+                                } catch (NumberFormatException e) {
+                                    errorLogger.warning("Не удалось распарсить подписчиков: " + valueText);
+                                }
+                            }
+                        }
+                    }
                     ParsedPublicationDto.ParsedAuthorDto authorDto = null;
                     if (authorEl != null) {
                         authorDto = new ParsedPublicationDto.ParsedAuthorDto(
                                 authorEl.text().trim(),
                                 authorEl.text().trim(),
-                                BigDecimal.ZERO,
-                                0
+                                rating,
+                                followers
                         );
                     }
 
