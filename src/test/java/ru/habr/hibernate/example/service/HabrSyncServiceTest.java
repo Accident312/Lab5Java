@@ -121,9 +121,7 @@ class HabrSyncServiceTest {
         verify(entityProcessor).processAuthor(any(ParsedPublicationDto.class));
         verify(entityProcessor).processCategories(any(ParsedPublicationDto.class));
 
-
         verify(publicationRepository, never()).save(any());
-
 
         verify(transaction).commit();
     }

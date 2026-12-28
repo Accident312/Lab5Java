@@ -31,7 +31,7 @@ jobs:
 
       - name: Run tests and generate coverage report
         run: mvn -B verify jacoco:report
-        
+
       - name: Upload JaCoCo Coverage Report
         if: always()
         uses: actions/upload-artifact@v4

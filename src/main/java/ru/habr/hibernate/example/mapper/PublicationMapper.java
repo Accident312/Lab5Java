@@ -21,7 +21,6 @@ public class PublicationMapper {
         return author;
     }
 
-
     public void updateAuthorEntity(Author existingAuthor, ParsedPublicationDto.ParsedAuthorDto dto) {
         if (existingAuthor != null && dto != null) {
             existingAuthor.setName(dto.name());
@@ -59,18 +58,15 @@ public class PublicationMapper {
         publication.setViewsCount(dto.viewsCount());
         publication.setPreviewText(dto.previewText());
 
-
         publication.setAuthor(author);
 
         if (categories != null) {
             publication.setCategories(categories);
         }
 
-
         Info info = new Info();
         info.setImageUrl(dto.imageUrl());
         info.setFullTextUrl(dto.fullTextUrl());
-
         publication.setInfo(info);
 
         return publication;

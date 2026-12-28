@@ -100,7 +100,7 @@ public class RealHabrParser implements HabrParser {
                     if (previewEl != null) previewText = previewEl.text().trim();
 
                     String imageUrl = "";
-                    Element imageEl = card.selectFirst(".lead-image img");
+                    Element imageEl = card.selectFirst(".lead-image");
                     if (imageEl != null) imageUrl = imageEl.attr("abs:src");
 
                     int readingTime = 0;

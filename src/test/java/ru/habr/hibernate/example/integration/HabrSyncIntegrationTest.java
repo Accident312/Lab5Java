@@ -73,7 +73,7 @@ class HabrSyncIntegrationTest {
 
     @Test
     void testInitialSave_noDuplicates() {
-        var dto = createTestDto("author1", "cat1");
+        var dto = createPub("author1", "cat1");
         syncService.saveOrUpdateArticles(List.of(dto));
 
         executeInTransaction(session -> {
@@ -90,7 +90,7 @@ class HabrSyncIntegrationTest {
 
     @Test
     void testRepeatedSync_updatesDataNoDuplicates() {
-        var dto1 = createTestDto("author1", "cat1");
+        var dto1 = createPub("author1", "cat1");
         syncService.saveOrUpdateArticles(List.of(dto1));
 
         long initialPubCount = executeInTransaction(s -> (long) pubRepo.findAll().size());
@@ -125,14 +125,11 @@ class HabrSyncIntegrationTest {
                 List.of(new ParsedPublicationDto.ParsedCategoryDto("slug_bad", "Title"))
         );
 
-        assertDoesNotThrow(() -> syncService.saveOrUpdateArticles(List.of(badDto)),
-                "Сервис не должен падать при ошибке в одной статье");
+        assertDoesNotThrow(() -> syncService.saveOrUpdateArticles(List.of(badDto)));
 
         executeInTransaction(session -> {
-            assertTrue(authorRepo.findByNickname(longNick).isEmpty(),
-                    "Автор с невалидным никнеймом не должен быть сохранен");
-            assertTrue(catRepo.findBySlug("slug_bad").isEmpty(),
-                    "Категория из неудачной транзакции не должна быть сохранена");
+            assertTrue(authorRepo.findByNickname(longNick).isEmpty());
+            assertTrue(catRepo.findBySlug("slug_bad").isEmpty());
             return null;
         });
     }
@@ -151,7 +148,7 @@ class HabrSyncIntegrationTest {
         set.add(cat1);
         set.add(cat2);
 
-        assertEquals(1, set.size(), "Категории с одинаковым slug должны считаться равными до сохранения");
+        assertEquals(1, set.size());
 
 
         executeInTransaction(session -> {
@@ -161,12 +158,12 @@ class HabrSyncIntegrationTest {
         });
 
         set.add(cat1);
-        assertEquals(1, set.size(), "Сохраненная сущность не должна дублироваться в сете");
+        assertEquals(1, set.size());
     }
 
-    private ParsedPublicationDto createTestDto(String nick, String catSlug) {
+    private ParsedPublicationDto createPub(String nick, String catSlug) {
         return new ParsedPublicationDto(
-                "Test Article " + System.currentTimeMillis(),
+                "Test Article 1",
                 LocalDateTime.now(), 5, 100, "Preview", "img.jpg",
                 "http://habr.com/post/" + System.currentTimeMillis() + "/",
                 new ParsedPublicationDto.ParsedAuthorDto(nick, "Name", BigDecimal.valueOf(4.5), 100),
