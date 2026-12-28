@@ -65,7 +65,7 @@ public class ApplicationRunner {
             }
         };
 
-        scheduler.scheduleWithFixedDelay(task, 0, 10, TimeUnit.SECONDS);
+        scheduler.scheduleWithFixedDelay(task, 0, 1, TimeUnit.SECONDS);
         infoLogger.info("Планировщик запущен. Используется: " + parser.getClass().getSimpleName());
     }
 
@@ -76,7 +76,7 @@ public class ApplicationRunner {
             if (scheduler != null) {
                 scheduler.shutdown();
                 try {
-                    if (!scheduler.awaitTermination(10, TimeUnit.SECONDS)) {
+                    if (!scheduler.awaitTermination(1, TimeUnit.SECONDS)) {
                         scheduler.shutdownNow();
                     }
                 } catch (InterruptedException e) {
