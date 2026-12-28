@@ -31,4 +31,12 @@ jobs:
 
       - name: Run tests and generate coverage report
         run: mvn -B verify jacoco:report
+        
+      - name: Upload JaCoCo Coverage Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jacoco-report
+          path: target/site/jacoco/
+          retention-days: 7
 
